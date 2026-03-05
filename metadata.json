@@ -1,0 +1,8 @@
+
+{
+  "name": "EduAdmin - Intelligent Course & Subscription Management",
+  "description": "A comprehensive administrative dashboard for managing educational platforms, featuring user CRUD, subscription tracking with automated alerts, course enrollment management, and robust security including 2FA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
